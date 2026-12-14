@@ -28,6 +28,12 @@ To see what actually moves non-brand search instead of mixing everything togethe
 | Track 3: Named elsewhere | Third-party citations, referring domains, AI answer engine visibility | AI answer visibility, referring domains, DR |
 | Track 4: Pages already ranking | Existing pages sitting at average Google position 4 to 15 | Clicks, impressions, CTR lift after auto-fixes |
 
+### Track 3 / AEO (complementary method)
+
+This repo’s Track 3 is a **scoreboard slot** for AI answer visibility and off-site citations. It is not a full answer-engine audit method. For a one-shot AEO audit (buyer prompts → multi-engine answers → mention/citation/recommendation scoring → ranked fixes), use upstream [OpenAEO](https://github.com/wespreadjam/openaeo) (`skills/openaeo/SKILL.md`; Claude Code: `/plugin marketplace add wespreadjam/openaeo` then `/plugin install openaeo@jam`). Keep classic GSC Find → Draft → Publish → Watch on Tracks 1/2/4 here.
+
+For **Etno Inteligencia** Project agents: start runbook + brand pack live in the MARKETING ETNO Cursor Project store — `docs/openaeo-etno-start.md` and `docs/aeo/` (fork-light; no Jam required).
+
 ## Repository layout
 
 | Path | What it contains |

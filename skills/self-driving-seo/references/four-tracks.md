@@ -10,6 +10,7 @@
    - Measured by live page count, organic clicks, and downstream workspace/template starts.
 3. **Track 3: Named elsewhere (off-site & AI answers)**
    - Referring domains, domain rating, and brand citation share across AI answer engines.
+   - For a full AEO audit method (prompt set, multi-engine collection, scoring honesty, site checks), use upstream [OpenAEO](https://github.com/wespreadjam/openaeo) as a complementary tool — not a replacement for this scoreboard or for Tracks 1/2/4. ETNO Inteligencia: Project docs `openaeo-etno-start.md` + `aeo/` brand pack.
 4. **Track 4: Pages already ranking (position 4 to 15)**
    - Non-homepage pages outside Tracks 1 and 2 sitting at average Google position 4 to 15.
    - Highest near-term ROI for title/meta alignment, FAQ schema, and internal links.
